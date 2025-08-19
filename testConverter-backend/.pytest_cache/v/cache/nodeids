@@ -1,0 +1,21 @@
+[
+  "src/conversion_logic/test_java_converter.py::TestJavaConverter::test_different_locators",
+  "src/conversion_logic/test_java_converter.py::TestJavaConverter::test_element_click",
+  "src/conversion_logic/test_java_converter.py::TestJavaConverter::test_element_send_keys",
+  "src/conversion_logic/test_java_converter.py::TestJavaConverter::test_file_conversion",
+  "src/conversion_logic/test_java_converter.py::TestJavaConverter::test_simple_navigation",
+  "src/conversion_logic/test_java_converter.py::TestJavaConverter::test_supported_patterns",
+  "src/conversion_logic/test_java_converter.py::TestJavaConverter::test_variable_action",
+  "src/conversion_logic/test_java_converter.py::TestJavaConverter::test_variable_declaration",
+  "src/conversion_logic/test_java_converter.py::TestJavaConverter::test_wait_condition",
+  "src/conversion_logic/test_python_converter.py::TestPythonConverter::test_assertion_conversion",
+  "src/conversion_logic/test_python_converter.py::TestPythonConverter::test_different_locators",
+  "src/conversion_logic/test_python_converter.py::TestPythonConverter::test_element_click",
+  "src/conversion_logic/test_python_converter.py::TestPythonConverter::test_element_send_keys",
+  "src/conversion_logic/test_python_converter.py::TestPythonConverter::test_file_conversion",
+  "src/conversion_logic/test_python_converter.py::TestPythonConverter::test_simple_navigation",
+  "src/conversion_logic/test_python_converter.py::TestPythonConverter::test_supported_patterns",
+  "src/conversion_logic/test_python_converter.py::TestPythonConverter::test_variable_action",
+  "src/conversion_logic/test_python_converter.py::TestPythonConverter::test_variable_declaration",
+  "src/conversion_logic/test_python_converter.py::TestPythonConverter::test_wait_condition"
+]

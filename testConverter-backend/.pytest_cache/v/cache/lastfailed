@@ -1,0 +1,13 @@
+{
+  "src/conversion_logic/test_java_converter.py::TestJavaConverter::test_different_locators": true,
+  "src/conversion_logic/test_java_converter.py::TestJavaConverter::test_variable_action": true,
+  "src/conversion_logic/test_java_converter.py::TestJavaConverter::test_wait_condition": true,
+  "src/conversion_logic/test_python_converter.py::TestPythonConverter::test_assertion_conversion": true,
+  "src/conversion_logic/test_python_converter.py::TestPythonConverter::test_different_locators": true,
+  "src/conversion_logic/test_python_converter.py::TestPythonConverter::test_element_click": true,
+  "src/conversion_logic/test_python_converter.py::TestPythonConverter::test_element_send_keys": true,
+  "src/conversion_logic/test_python_converter.py::TestPythonConverter::test_file_conversion": true,
+  "src/conversion_logic/test_python_converter.py::TestPythonConverter::test_simple_navigation": true,
+  "src/conversion_logic/test_python_converter.py::TestPythonConverter::test_variable_declaration": true,
+  "src/conversion_logic/test_python_converter.py::TestPythonConverter::test_wait_condition": true
+}

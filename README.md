@@ -1,4 +1,4 @@
-# Test Converter
+# PLAYSHIFT : Selnium to Playwright Test Converter tool
 
 A comprehensive web application that converts Selenium automation code (Java/Python) to Playwright TypeScript, featuring an enterprise-grade UI, real-time conversion dashboard, and advanced file processing capabilities.
 
